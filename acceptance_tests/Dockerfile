@@ -53,3 +53,7 @@ COPY . ./
 CMD ["tail", "-f", "/dev/null"]
 
 ENV C2C_REQUESTS_DEFAULT_TIMEOUT=10
+
+# Run as the www-data user instead of root (Trivy DS-0002), the services of the
+# docker-compose file already override the user (12311 / www-data)
+USER www-data
