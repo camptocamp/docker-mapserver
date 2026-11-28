@@ -153,3 +153,9 @@ CMD ["/usr/local/bin/start-server"]
 VOLUME /tmp
 
 WORKDIR /etc/mapserver
+
+# Run as the www-data user instead of root (Trivy DS-0002).
+# The start-server script already supports the non-root mode (it keeps the listen
+# port 8080), the Apache runtime directories (APACHE_RUN_DIR=/tmp/apache2) and the
+# error log (stderr) are writable, and the config directories are only read.
+USER www-data
