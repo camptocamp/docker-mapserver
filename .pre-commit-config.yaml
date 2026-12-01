@@ -24,12 +24,12 @@ repos:
       - id: copyright
       - id: poetry-lock
         additional_dependencies:
-          - poetry==2.5.1 # pypi
+          - poetry==2.5.2 # pypi
         exclude: ^pyproject.toml$
       - id: canonicalize
       - id: uv-lock
         additional_dependencies:
-          - uv==0.13.8 # pypi
+          - uv==0.13.9 # pypi
         files: ^\.github/publish/pyproject\.toml$
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
