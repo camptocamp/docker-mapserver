@@ -110,7 +110,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libmount1: 2.39.3-9ubuntu6.6
   ubuntu_24_04/libncursesw6: 6.4+20240113-1ubuntu2.2
   ubuntu_24_04/libnettle8t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.4
+  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.5
   ubuntu_24_04/libnpth0t64: 1.6-3.1build1
   ubuntu_24_04/libopenjp2-7: 2.5.0-2ubuntu0.5
   ubuntu_24_04/libp11-kit0: 0.25.3-4ubuntu2.2
@@ -329,7 +329,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libmount1: 2.39.3-9ubuntu6.6
   ubuntu_24_04/libncursesw6: 6.4+20240113-1ubuntu2.2
   ubuntu_24_04/libnettle8t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.4
+  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.5
   ubuntu_24_04/libnpth0t64: 1.6-3.1build1
   ubuntu_24_04/libopenjp2-7: 2.5.0-2ubuntu0.5
   ubuntu_24_04/libp11-kit0: 0.25.3-4ubuntu2.2
