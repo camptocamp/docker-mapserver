@@ -1,0 +1,29 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore:
+  SNYK-PYTHON-REQUESTS-15763443:
+    - '*':
+        reason: c2cciutils 1.6.25 pins requests==2.32.5, a minor bump of c2cciutils is not allowed on this stabilization branch
+        created: 2026-12-02T19:25:47.000Z
+  SNYK-PYTHON-URLLIB3-16642024:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3==2.6.3, a minor bump of c2cciutils is not allowed on this stabilization branch
+        created: 2026-12-02T19:25:47.000Z
+  SNYK-PYTHON-URLLIB3-16642059:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3==2.6.3, a minor bump of c2cciutils is not allowed on this stabilization branch
+        created: 2026-12-02T19:25:47.000Z
+  SNYK-PYTHON-URLLIB3-20302844:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3==2.6.3, a minor bump of c2cciutils is not allowed on this stabilization branch
+        created: 2026-12-02T19:25:47.000Z
+  SNYK-PYTHON-URLLIB3-20302845:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3==2.6.3, a minor bump of c2cciutils is not allowed on this stabilization branch
+        created: 2026-12-02T19:25:47.000Z
+  SNYK-PYTHON-URLLIB3-20302846:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3==2.6.3, a minor bump of c2cciutils is not allowed on this stabilization branch
+        created: 2026-12-02T19:25:47.000Z
+patch: {}
