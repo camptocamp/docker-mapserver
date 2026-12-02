@@ -122,7 +122,7 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libmuparser2v5: 2.3.4-2
   ubuntu_26_04/libncursesw6: 6.6+20251231-1
   ubuntu_26_04/libnettle8t64: 3.10.2-1
-  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.2
+  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.3
   ubuntu_26_04/libopenjp2-7: 2.5.4-1ubuntu0.1
   ubuntu_26_04/libp11-kit0: 0.26.2-2
   ubuntu_26_04/libpam-modules: 1.7.0-5ubuntu3.2
@@ -352,7 +352,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libmuparser2v5: 2.3.4-2
   ubuntu_26_04/libncursesw6: 6.6+20251231-1
   ubuntu_26_04/libnettle8t64: 3.10.2-1
-  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.2
+  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.3
   ubuntu_26_04/libopenjp2-7: 2.5.4-1ubuntu0.1
   ubuntu_26_04/libp11-kit0: 0.26.2-2
   ubuntu_26_04/libpam-modules: 1.7.0-5ubuntu3.2
