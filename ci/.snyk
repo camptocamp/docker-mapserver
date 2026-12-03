@@ -1,0 +1,17 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore:
+  SNYK-PYTHON-REQUESTS-15763443:
+    - '*':
+        reason: c2cciutils 1.6.25 pins requests 2.32.5 and a minor update of c2cciutils to 1.7.x is not allowed on this stabilization branch; the vulnerable extract_zipped_paths() function is not used by the CI tooling, only Python 3.11 GitHub runners are affected, the published images are not concerned
+        created: 2026-12-03T00:00:00.000Z
+  SNYK-PYTHON-URLLIB3-16642059:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3 2.6.3 and a minor update of c2cciutils to 1.7.x is not allowed on this stabilization branch; the vulnerable Brotli/drain_conn() streaming cases are not used against untrusted servers by the CI tooling, the published images are not concerned
+        created: 2026-12-03T00:00:00.000Z
+  SNYK-PYTHON-URLLIB3-20302844:
+    - '*':
+        reason: c2cciutils 1.6.25 pins urllib3 2.6.3 and a minor update of c2cciutils to 1.7.x is not allowed on this stabilization branch; the vulnerability requires an HTTPS proxy configured with proxy_ssl_context which the CI does not use, the published images are not concerned
+        created: 2026-12-03T00:00:00.000Z
+patch: {}
