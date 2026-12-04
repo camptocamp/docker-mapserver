@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: echo "${HOME}/.local/bin" >> ${GITHUB_PATH}
-      - run: python3 -m pip install --user '--only-binary=:all:' --no-binary=markdown-table --requirement=ci/requirements.txt
+      - run: python3 -m pip install --user '--only-binary=:all:' --requirement=ci/requirements.txt
 
       - name: Checks
         run: c2cciutils-checks
