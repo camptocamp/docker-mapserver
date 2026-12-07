@@ -87,7 +87,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libgssapi-krb5-2: 1.20.1-6ubuntu2.12
   ubuntu_24_04/libharfbuzz0b: 8.3.0-2build2
   ubuntu_24_04/libhogweed6t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libicu74: 74.2-1ubuntu3.2
+  ubuntu_24_04/libicu74: 74.2-1ubuntu3.3
   ubuntu_24_04/libidn2-0: 2.3.7-2build1
   ubuntu_24_04/libjansson4: 2.14-2build2
   ubuntu_24_04/libjbig0: 2.1-6.1ubuntu2
@@ -177,7 +177,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libxrender1: 1:0.9.10-1.1ubuntu0.1
   ubuntu_24_04/libxslt1.1: 1.1.39-0exp1ubuntu0.24.04.3
   ubuntu_24_04/libxxhash0: 0.8.2-2build1
-  ubuntu_24_04/libzstd1: 1.5.5+dfsg2-2build1.1
+  ubuntu_24_04/libzstd1: 1.5.5+dfsg2-2ubuntu0.1
   ubuntu_24_04/lighttpd: 1.4.74-1ubuntu3
   ubuntu_24_04/lighttpd-modules-lua: 1.4.74-1ubuntu3
   ubuntu_24_04/login: 1:4.13+dfsg1-4ubuntu3.2
@@ -303,7 +303,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libgssapi-krb5-2: 1.20.1-6ubuntu2.12
   ubuntu_24_04/libharfbuzz0b: 8.3.0-2build2
   ubuntu_24_04/libhogweed6t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libicu74: 74.2-1ubuntu3.2
+  ubuntu_24_04/libicu74: 74.2-1ubuntu3.3
   ubuntu_24_04/libidn2-0: 2.3.7-2build1.1
   ubuntu_24_04/libjansson4: 2.14-2build2
   ubuntu_24_04/libjbig0: 2.1-6.1ubuntu2
@@ -393,7 +393,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libxrender1: 1:0.9.10-1.1ubuntu0.1
   ubuntu_24_04/libxslt1.1: 1.1.39-0exp1ubuntu0.24.04.3
   ubuntu_24_04/libxxhash0: 0.8.2-2build1
-  ubuntu_24_04/libzstd1: 1.5.5+dfsg2-2build1.1
+  ubuntu_24_04/libzstd1: 1.5.5+dfsg2-2ubuntu0.1
   ubuntu_24_04/lighttpd: 1.4.74-1ubuntu3
   ubuntu_24_04/lighttpd-modules-lua: 1.4.74-1ubuntu3
   ubuntu_24_04/login: 1:4.13+dfsg1-4ubuntu3.2
