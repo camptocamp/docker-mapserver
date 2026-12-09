@@ -92,7 +92,11 @@ RUN --mount=type=cache,target=/var/cache,sharing=locked \
     && apt-get install --assume-yes --no-install-recommends ca-certificates apache2 libapache2-mod-fcgid \
         libfribidi0 librsvg2-2 libpng16-16 libgif7 libfcgi0ldbl \
         libxslt1.1 libprotobuf-c1 libaio1t64 libpcre2-posix3 glibc-tools \
-        spawn-fcgi lighttpd lighttpd-modules-lua
+        spawn-fcgi lighttpd lighttpd-modules-lua \
+    # The Ubuntu 26.04 image ships Canonical's Pebble as an untracked Go binary (not
+    # patchable by apt, https://bugs.launchpad.net/cloud-images/+bug/2153133), we don't use it
+    && rm -rf /usr/bin/pebble /var/lib/pebble \
+    && test ! -e /usr/bin/pebble
 
 RUN a2enmod fcgid headers status \
     && a2dismod -f auth_basic authn_file authn_core authz_user autoindex dir \
