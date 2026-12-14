@@ -117,9 +117,9 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libpam-modules-bin: 1.5.3-5ubuntu5.7
   ubuntu_24_04/libpam-runtime: 1.5.3-5ubuntu5.7
   ubuntu_24_04/libpam0g: 1.5.3-5ubuntu5.7
-  ubuntu_24_04/libpango-1.0-0: 1.52.1+ds-1build1
-  ubuntu_24_04/libpangocairo-1.0-0: 1.52.1+ds-1build1
-  ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1build1
+  ubuntu_24_04/libpango-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
+  ubuntu_24_04/libpangocairo-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
+  ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
   ubuntu_24_04/libpcre2-8-0: 10.42-4ubuntu2.2
   ubuntu_24_04/libpcre2-posix3: 10.42-4ubuntu2.2
   ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.7
@@ -333,9 +333,9 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libpam-modules-bin: 1.5.3-5ubuntu5.7
   ubuntu_24_04/libpam-runtime: 1.5.3-5ubuntu5.7
   ubuntu_24_04/libpam0g: 1.5.3-5ubuntu5.7
-  ubuntu_24_04/libpango-1.0-0: 1.52.1+ds-1build1
-  ubuntu_24_04/libpangocairo-1.0-0: 1.52.1+ds-1build1
-  ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1build1
+  ubuntu_24_04/libpango-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
+  ubuntu_24_04/libpangocairo-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
+  ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
   ubuntu_24_04/libpcre2-8-0: 10.42-4ubuntu2.2
   ubuntu_24_04/libpcre2-posix3: 10.42-4ubuntu2.2
   ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.7
