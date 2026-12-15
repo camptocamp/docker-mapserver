@@ -15,7 +15,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/debconf: 1.5.86ubuntu1
   ubuntu_24_04/debianutils: 5.17build1
   ubuntu_24_04/diffutils: 1:3.10-1ubuntu0.1
-  ubuntu_24_04/dpkg: 1.22.6ubuntu6.6
+  ubuntu_24_04/dpkg: 1.22.6ubuntu6.7
   ubuntu_24_04/e2fsprogs: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/findutils: 4.9.0-5build1
   ubuntu_24_04/fontconfig: 2.15.0-1.1ubuntu2
@@ -231,7 +231,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/debconf: 1.5.86ubuntu1
   ubuntu_24_04/debianutils: 5.17build1
   ubuntu_24_04/diffutils: 1:3.10-1ubuntu0.1
-  ubuntu_24_04/dpkg: 1.22.6ubuntu6.6
+  ubuntu_24_04/dpkg: 1.22.6ubuntu6.7
   ubuntu_24_04/e2fsprogs: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/findutils: 4.9.0-5build1
   ubuntu_24_04/fontconfig: 2.15.0-1.1ubuntu2
