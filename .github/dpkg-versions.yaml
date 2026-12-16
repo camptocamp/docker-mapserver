@@ -72,8 +72,8 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libgcrypt20: 1.10.3-2ubuntu0.2
   ubuntu_24_04/libgdbm-compat4t64: 1.23-5.1build1
   ubuntu_24_04/libgdbm6t64: 1.23-5.1build1
-  ubuntu_24_04/libgdk-pixbuf-2.0-0: 2.42.10+dfsg-3ubuntu3.3
-  ubuntu_24_04/libgdk-pixbuf2.0-common: 2.42.10+dfsg-3ubuntu3.3
+  ubuntu_24_04/libgdk-pixbuf-2.0-0: 2.42.10+dfsg-3ubuntu3.4
+  ubuntu_24_04/libgdk-pixbuf2.0-common: 2.42.10+dfsg-3ubuntu3.4
   ubuntu_24_04/libgeos-c1t64: 3.12.1-3build1
   ubuntu_24_04/libgeos3.12.1t64: 3.12.1-3build1
   ubuntu_24_04/libgfortran5: 14.2.0-4ubuntu2~24.04.2
@@ -123,7 +123,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
   ubuntu_24_04/libpcre2-8-0: 10.42-4ubuntu2.2
   ubuntu_24_04/libpcre2-posix3: 10.42-4ubuntu2.2
-  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.7
+  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.8
   ubuntu_24_04/libpixman-1-0: 0.42.2-1build1
   ubuntu_24_04/libpng16-16t64: 1.6.43-5ubuntu0.7
   ubuntu_24_04/libpq5: 16.16-0ubuntu0.24.04.1
@@ -193,9 +193,9 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/netbase: '6.4'
   ubuntu_24_04/openssl: 3.0.13-0ubuntu3.18
   ubuntu_24_04/passwd: 1:4.13+dfsg1-4ubuntu3.2
-  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.7
-  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.7
-  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.7
+  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.8
   ubuntu_24_04/procps: 2:4.0.4-4ubuntu3.2
   ubuntu_24_04/proj-data: 9.4.0-1build2
   ubuntu_24_04/python-is-python3: 3.11.4-1
@@ -203,7 +203,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/python3-minimal: 3.12.3-0ubuntu2.1
   ubuntu_24_04/python3-numpy: 1:1.26.4+ds-6ubuntu1
   ubuntu_24_04/python3-pil: 10.2.0-1ubuntu1.5
-  ubuntu_24_04/python3-pkg-resources: 68.1.2-2ubuntu1.2
+  ubuntu_24_04/python3-pkg-resources: 68.1.2-2ubuntu1.3
   ubuntu_24_04/python3.12: 3.12.3-1ubuntu0.18
   ubuntu_24_04/python3.12-minimal: 3.12.3-1ubuntu0.18
   ubuntu_24_04/readline-common: 8.2-4build1
@@ -291,8 +291,8 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libgcrypt20: 1.10.3-2ubuntu0.2
   ubuntu_24_04/libgdbm-compat4t64: 1.23-5.1build1
   ubuntu_24_04/libgdbm6t64: 1.23-5.1build1
-  ubuntu_24_04/libgdk-pixbuf-2.0-0: 2.42.10+dfsg-3ubuntu3.3
-  ubuntu_24_04/libgdk-pixbuf2.0-common: 2.42.10+dfsg-3ubuntu3.3
+  ubuntu_24_04/libgdk-pixbuf-2.0-0: 2.42.10+dfsg-3ubuntu3.4
+  ubuntu_24_04/libgdk-pixbuf2.0-common: 2.42.10+dfsg-3ubuntu3.4
   ubuntu_24_04/libgeos-c1t64: 3.12.1-3build1
   ubuntu_24_04/libgeos3.12.1t64: 3.12.1-3build1
   ubuntu_24_04/libgfortran5: 14.2.0-4ubuntu2~24.04.2
@@ -342,7 +342,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
   ubuntu_24_04/libpcre2-8-0: 10.42-4ubuntu2.2
   ubuntu_24_04/libpcre2-posix3: 10.42-4ubuntu2.2
-  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.7
+  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.8
   ubuntu_24_04/libpixman-1-0: 0.42.2-1build1
   ubuntu_24_04/libpng16-16t64: 1.6.43-5ubuntu0.7
   ubuntu_24_04/libpq5: 16.16-0ubuntu0.24.04.1
@@ -412,9 +412,9 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/netbase: '6.4'
   ubuntu_24_04/openssl: 3.0.13-0ubuntu3.18
   ubuntu_24_04/passwd: 1:4.13+dfsg1-4ubuntu3.2
-  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.7
-  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.7
-  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.7
+  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.8
   ubuntu_24_04/procps: 2:4.0.4-4ubuntu3.2
   ubuntu_24_04/proj-data: 9.4.0-1build2
   ubuntu_24_04/python-is-python3: 3.11.4-1
@@ -422,7 +422,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/python3-minimal: 3.12.3-0ubuntu2.1
   ubuntu_24_04/python3-numpy: 1:1.26.4+ds-6ubuntu1
   ubuntu_24_04/python3-pil: 10.2.0-1ubuntu1.5
-  ubuntu_24_04/python3-pkg-resources: 68.1.2-2ubuntu1.2
+  ubuntu_24_04/python3-pkg-resources: 68.1.2-2ubuntu1.3
   ubuntu_24_04/python3.12: 3.12.3-1ubuntu0.18
   ubuntu_24_04/python3.12-minimal: 3.12.3-1ubuntu0.18
   ubuntu_24_04/readline-common: 8.2-4build1
