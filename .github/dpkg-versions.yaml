@@ -10,7 +10,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/bsdutils: 1:2.39.3-9ubuntu6.7
   ubuntu_24_04/ca-certificates: 20261130ubuntu0.24.04.1
   ubuntu_24_04/coreutils: 9.4-3ubuntu6.3
-  ubuntu_24_04/curl: 8.5.0-2ubuntu10.16
+  ubuntu_24_04/curl: 8.5.0-2ubuntu10.17
   ubuntu_24_04/dash: 0.5.12-6ubuntu5
   ubuntu_24_04/debconf: 1.5.86ubuntu1
   ubuntu_24_04/debianutils: 5.17build1
@@ -54,8 +54,8 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libcap2: 1:2.66-5ubuntu2.4
   ubuntu_24_04/libcom-err2: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
-  ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
-  ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
+  ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.17
+  ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.17
   ubuntu_24_04/libdatrie1: 0.2.13-3build1
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
@@ -122,7 +122,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
   ubuntu_24_04/libpcre2-8-0: 10.42-4ubuntu2.2
   ubuntu_24_04/libpcre2-posix3: 10.42-4ubuntu2.2
-  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.9
   ubuntu_24_04/libpixman-1-0: 0.42.2-1build1
   ubuntu_24_04/libpng16-16t64: 1.6.43-5ubuntu0.7
   ubuntu_24_04/libpq5: 16.16-0ubuntu0.24.04.1
@@ -190,9 +190,9 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/netbase: '6.4'
   ubuntu_24_04/openssl: 3.0.13-0ubuntu3.18
   ubuntu_24_04/passwd: 1:4.13+dfsg1-4ubuntu3.4
-  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.8
-  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.8
-  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.9
+  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.9
+  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.9
   ubuntu_24_04/procps: 2:4.0.4-4ubuntu3.2
   ubuntu_24_04/proj-data: 9.4.0-1build2
   ubuntu_24_04/python-is-python3: 3.11.4-1
@@ -226,7 +226,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/bsdutils: 1:2.39.3-9ubuntu6.7
   ubuntu_24_04/ca-certificates: 20261130ubuntu0.24.04.1
   ubuntu_24_04/coreutils: 9.4-3ubuntu6.3
-  ubuntu_24_04/curl: 8.5.0-2ubuntu10.16
+  ubuntu_24_04/curl: 8.5.0-2ubuntu10.17
   ubuntu_24_04/dash: 0.5.12-6ubuntu5
   ubuntu_24_04/debconf: 1.5.86ubuntu1
   ubuntu_24_04/debianutils: 5.17build1
@@ -270,8 +270,8 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libcap2: 1:2.66-5ubuntu2.4
   ubuntu_24_04/libcom-err2: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
-  ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
-  ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
+  ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.17
+  ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.17
   ubuntu_24_04/libdatrie1: 0.2.13-3build1
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
@@ -338,7 +338,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libpangoft2-1.0-0: 1.52.1+ds-1ubuntu0.24.04.1
   ubuntu_24_04/libpcre2-8-0: 10.42-4ubuntu2.2
   ubuntu_24_04/libpcre2-posix3: 10.42-4ubuntu2.2
-  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/libperl5.38t64: 5.38.2-3.2ubuntu0.9
   ubuntu_24_04/libpixman-1-0: 0.42.2-1build1
   ubuntu_24_04/libpng16-16t64: 1.6.43-5ubuntu0.7
   ubuntu_24_04/libpq5: 16.16-0ubuntu0.24.04.1
@@ -406,9 +406,9 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/netbase: '6.4'
   ubuntu_24_04/openssl: 3.0.13-0ubuntu3.18
   ubuntu_24_04/passwd: 1:4.13+dfsg1-4ubuntu3.4
-  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.8
-  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.8
-  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.8
+  ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.9
+  ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.9
+  ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.9
   ubuntu_24_04/procps: 2:4.0.4-4ubuntu3.2
   ubuntu_24_04/proj-data: 9.4.0-1build2
   ubuntu_24_04/python-is-python3: 3.11.4-1
