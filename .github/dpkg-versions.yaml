@@ -60,8 +60,8 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libcap2: 1:2.75-10ubuntu2
   ubuntu_26_04/libcom-err2: 1.47.2-3ubuntu4
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
-  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
-  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
+  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.9
+  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.9
   ubuntu_26_04/libdatrie1: 0.2.14-1
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
@@ -134,7 +134,7 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libpangoft2-1.0-0: 1.57.0-1ubuntu0.1
   ubuntu_26_04/libpcre2-8-0: 10.46-1ubuntu0.1
   ubuntu_26_04/libpcre2-posix3: 10.46-1ubuntu0.1
-  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/libpixman-1-0: 0.46.4-1
   ubuntu_26_04/libpng16-16t64: 1.6.57-1ubuntu0.1
   ubuntu_26_04/libpq5: 18.7-0ubuntu0.26.04.1
@@ -204,9 +204,9 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/openssl: 3.5.5-1ubuntu3.8
   ubuntu_26_04/openssl-provider-legacy: 3.5.5-1ubuntu3.8
   ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.2
-  ubuntu_26_04/perl: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/perl: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/procps: 2:4.0.4-9ubuntu1
   ubuntu_26_04/proj-data: 9.7.1-1
   ubuntu_26_04/python-is-python3: 3.13.3-1+build1
@@ -290,8 +290,8 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libcap2: 1:2.75-10ubuntu2
   ubuntu_26_04/libcom-err2: 1.47.2-3ubuntu4
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
-  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
-  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
+  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.9
+  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.9
   ubuntu_26_04/libdatrie1: 0.2.14-1
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
@@ -364,7 +364,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libpangoft2-1.0-0: 1.57.0-1ubuntu0.1
   ubuntu_26_04/libpcre2-8-0: 10.46-1ubuntu0.1
   ubuntu_26_04/libpcre2-posix3: 10.46-1ubuntu0.1
-  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/libpixman-1-0: 0.46.4-1
   ubuntu_26_04/libpng16-16t64: 1.6.57-1ubuntu0.1
   ubuntu_26_04/libpq5: 18.7-0ubuntu0.26.04.1
@@ -434,9 +434,9 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/openssl: 3.5.5-1ubuntu3.8
   ubuntu_26_04/openssl-provider-legacy: 3.5.5-1ubuntu3.8
   ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.2
-  ubuntu_26_04/perl: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/perl: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/procps: 2:4.0.4-9ubuntu1
   ubuntu_26_04/proj-data: 9.7.1-1
   ubuntu_26_04/python-is-python3: 3.13.3-1+build1
