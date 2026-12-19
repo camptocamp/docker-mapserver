@@ -1,0 +1,6 @@
+# Ignore the pre-existing findings of the Trivy pull request scan
+# (`Audit (Snyk/dpkg/Renovate/Trivy) - trivy-pull-request`) on the stabilization branches.
+misconfigurations:
+  - id: DS-0002
+    reason: Running as root is the historical design of the images; the migration to a
+      non-root user is done on the development branch only and is not backportable.
