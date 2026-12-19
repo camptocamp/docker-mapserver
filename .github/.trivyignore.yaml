@@ -1,0 +1,14 @@
+misconfigurations:
+  # The non-root runtime (PR #2179, port 8080) is only on master, backporting
+  # it here would break the deployments binding the image to port 80
+  - id: DS-0002
+    statement: The stabilization branch image still runs as root, the non-root change is not backported
+    paths:
+      - Dockerfile
+
+  # Image used only for the acceptance tests, not published, the test
+  # compose files override the user anyway
+  - id: DS-0002
+    statement: Test image, not a published runtime image
+    paths:
+      - acceptance_tests/Dockerfile
