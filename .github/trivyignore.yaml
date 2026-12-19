@@ -1,0 +1,5 @@
+misconfigurations:
+  # The MapServer image is designed to run as root on this branch (the master branch sets a non-root USER)
+  - id: DS-0002
+    namespace: builtin.dockerfile.DS002
+    statement: "Image user should not be 'root'"
