@@ -51,9 +51,9 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libbrotli1: 1.2.0-3ubuntu0.1
   ubuntu_26_04/libbsd0: 0.12.2-2build2
   ubuntu_26_04/libbz2-1.0: 1.0.8-6ubuntu0.1
-  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.8
-  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.8
-  ubuntu_26_04/libc6: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.9
+  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.9
+  ubuntu_26_04/libc6: 2.43-2ubuntu2.9
   ubuntu_26_04/libcairo-gobject2: 1.18.4-3
   ubuntu_26_04/libcairo2: 1.18.4-3
   ubuntu_26_04/libcap-ng0: 0.8.5-4build5
@@ -66,7 +66,7 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.5
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.6
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libfcgi0t64: 2.4.5-0.1build2
   ubuntu_26_04/libffi8: 3.5.2-4
@@ -281,9 +281,9 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libbrotli1: 1.2.0-3ubuntu0.1
   ubuntu_26_04/libbsd0: 0.12.2-2build2
   ubuntu_26_04/libbz2-1.0: 1.0.8-6ubuntu0.1
-  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.8
-  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.8
-  ubuntu_26_04/libc6: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.9
+  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.9
+  ubuntu_26_04/libc6: 2.43-2ubuntu2.9
   ubuntu_26_04/libcairo-gobject2: 1.18.4-3
   ubuntu_26_04/libcairo2: 1.18.4-3
   ubuntu_26_04/libcap-ng0: 0.8.5-4build5
@@ -296,7 +296,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.5
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.6
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libfcgi0t64: 2.4.5-0.1build2
   ubuntu_26_04/libffi8: 3.5.2-4
