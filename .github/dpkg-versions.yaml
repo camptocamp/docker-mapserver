@@ -46,8 +46,8 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libbrotli1: 1.1.0-2ubuntu0.1
   ubuntu_24_04/libbsd0: 0.12.1-1build1.1
   ubuntu_24_04/libbz2-1.0: 1.0.8-5.1ubuntu0.1
-  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.13
-  ubuntu_24_04/libc6: 2.39-0ubuntu8.13
+  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.14
+  ubuntu_24_04/libc6: 2.39-0ubuntu8.14
   ubuntu_24_04/libcairo-gobject2: 1.18.0-3build1
   ubuntu_24_04/libcairo2: 1.18.0-3build1
   ubuntu_24_04/libcap-ng0: 0.8.4-2build2
@@ -60,7 +60,7 @@ camptocamp/mapserver:latest:
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
   ubuntu_24_04/libdeflate0: 1.19-1build1.1
-  ubuntu_24_04/libexpat1: 2.6.1-2ubuntu0.9
+  ubuntu_24_04/libexpat1: 2.6.1-2ubuntu0.10
   ubuntu_24_04/libext2fs2t64: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/libfcgi0t64: 2.4.2-2.1ubuntu0.24.04.1
   ubuntu_24_04/libffi8: 3.4.6-1build1
@@ -265,8 +265,8 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libbrotli1: 1.1.0-2ubuntu0.1
   ubuntu_24_04/libbsd0: 0.12.1-1build1.1
   ubuntu_24_04/libbz2-1.0: 1.0.8-5.1ubuntu0.1
-  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.13
-  ubuntu_24_04/libc6: 2.39-0ubuntu8.13
+  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.14
+  ubuntu_24_04/libc6: 2.39-0ubuntu8.14
   ubuntu_24_04/libcairo-gobject2: 1.18.0-3build1
   ubuntu_24_04/libcairo2: 1.18.0-3build1
   ubuntu_24_04/libcap-ng0: 0.8.4-2build2
@@ -279,7 +279,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
   ubuntu_24_04/libdeflate0: 1.19-1build1.1
-  ubuntu_24_04/libexpat1: 2.6.1-2ubuntu0.9
+  ubuntu_24_04/libexpat1: 2.6.1-2ubuntu0.10
   ubuntu_24_04/libext2fs2t64: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/libfcgi0t64: 2.4.2-2.1ubuntu0.24.04.1
   ubuntu_24_04/libffi8: 3.4.6-1build1
