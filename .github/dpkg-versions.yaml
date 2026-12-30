@@ -103,7 +103,7 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libjbig0: 2.1-6.1ubuntu3
   ubuntu_26_04/libjpeg-turbo8: 2.1.5-4ubuntu4
   ubuntu_26_04/libjpeg8: 8c-2ubuntu12
-  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.4
+  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.5
   ubuntu_26_04/libk5crypto3: 1.22.1-2ubuntu4.4
   ubuntu_26_04/libkeyutils1: 1.6.3-6ubuntu3
   ubuntu_26_04/libkrb5-3: 1.22.1-2ubuntu4.4
@@ -160,7 +160,7 @@ camptocamp/mapserver:latest:
   ubuntu_26_04/libsharpyuv0: 1.5.0-0.1build1
   ubuntu_26_04/libsmartcols1: 2.41.3-3ubuntu2.4
   ubuntu_26_04/libspatialite8t64: 5.1.0-3ubuntu2
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.7
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.8
@@ -333,7 +333,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libjbig0: 2.1-6.1ubuntu3
   ubuntu_26_04/libjpeg-turbo8: 2.1.5-4ubuntu4
   ubuntu_26_04/libjpeg8: 8c-2ubuntu12
-  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.4
+  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.5
   ubuntu_26_04/libk5crypto3: 1.22.1-2ubuntu4.4
   ubuntu_26_04/libkeyutils1: 1.6.3-6ubuntu3
   ubuntu_26_04/libkrb5-3: 1.22.1-2ubuntu4.4
@@ -390,7 +390,7 @@ camptocamp/mapserver:latest-arm64:
   ubuntu_26_04/libsharpyuv0: 1.5.0-0.1build1
   ubuntu_26_04/libsmartcols1: 2.41.3-3ubuntu2.4
   ubuntu_26_04/libspatialite8t64: 5.1.0-3ubuntu2
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.7
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.8
